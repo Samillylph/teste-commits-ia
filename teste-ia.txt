@@ -1,0 +1,1 @@
+Arquivo criado pelo ChatGPT para verificar a autoria de commits pela integração GitHub.
